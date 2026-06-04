@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build FPS Game",
+      "type": "shell",
+      "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+      "args": [
+        "${workspaceFolder}\\src\\main.cpp",
+        "-o",
+        "${workspaceFolder}\\src\\output.exe",
+        "-I", "D:\\StudyFolder\\UFTB\\study backup\\4th year\\4.1\\Computer Graphics and animation\\ProjectsUnderVS\\dependencies\\freeglut\\include",
+        "-L", "D:\\StudyFolder\\UFTB\\study backup\\4th year\\4.1\\Computer Graphics and animation\\ProjectsUnderVS\\dependencies\\freeglut\\lib",
+        "-lfreeglut",
+        "-lopengl32",
+        "-lglu32",
+        "-mwindows"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

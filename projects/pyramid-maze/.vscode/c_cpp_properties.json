@@ -1,0 +1,16 @@
+{
+  "configurations": [
+    {
+      "name": "Win32",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "D:\\StudyFolder\\UFTB\\study backup\\4th year\\4.1\\Computer Graphics and animation\\ProjectsUnderVS\\dependencies\\freeglut\\include"
+      ],
+      "compilerPath": "C:\\msys64\\mingw64\\bin\\g++.exe",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "windows-gcc-x64"
+    }
+  ],
+  "version": 4
+}
