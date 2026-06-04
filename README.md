@@ -32,11 +32,9 @@
 
 ## 🎬 Demo Video
 
-[![Pyramid Maze Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID_HERE/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID_HERE)
+[![Pyramid Maze Demo](https://img.youtube.com/vi/YI2y4RjtUbc/maxresdefault.jpg)](https://youtu.be/YI2y4RjtUbc)
 
-**▶ [Watch Full Demo on YouTube](https://youtu.be/YOUR_VIDEO_ID_HERE)**
-
-*(Replace `YOUR_VIDEO_ID_HERE` with your actual YouTube video ID)*
+**▶ [Watch Full Demo on YouTube](https://youtu.be/YI2y4RjtUbc)**
 
 ---
 
